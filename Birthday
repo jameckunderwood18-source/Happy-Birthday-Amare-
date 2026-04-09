@@ -1,0 +1,25 @@
+  for (let i = 0; i < 30; i++) {
+    let s = document.createElement("div");
+    s.className = "sparkle";
+    s.style.left = centerX + "px";
+    s.style.top = centerY + "px";
+    s.style.setProperty('--x', (Math.random()*200-100)+"px");
+    s.style.setProperty('--y', (Math.random()*200-100)+"px");
+    document.body.appendChild(s);
+    setTimeout(()=>s.remove(),1000);
+  }
+}
+
+/* Poké Ball Balloons */
+function createBalloons() {
+  for (let i=0;i<12;i++) {
+    let b=document.createElement("div");
+    b.className="balloon";
+    b.style.left=Math.random()*window.innerWidth+"px";
+    document.body.appendChild(b);
+  }
+}
+</script>
+
+</body>
+</html>
